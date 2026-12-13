@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Arya Electric</string>
+    <string name="brand_tagline">Precision Power, Smart Living &amp; Certified Safety</string>
+    <string name="nav_home">Overview</string>
+    <string name="nav_catalog">Catalog</string>
+    <string name="nav_safety">Safety</string>
+    <string name="nav_tools">Calculator</string>
+    <string name="nav_support">Contact</string>
+</resources>

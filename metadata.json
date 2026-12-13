@@ -1,0 +1,6 @@
+{
+  "name": "Arya Electric",
+  "description": "Complete customer information hub for Arya Electric — explore electrical services, product solutions, load calculator, safety guides, FAQs, and request estimates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
